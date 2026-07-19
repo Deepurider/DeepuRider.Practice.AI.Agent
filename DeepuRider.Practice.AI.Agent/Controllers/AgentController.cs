@@ -18,7 +18,7 @@ namespace DeepuRider.Practice.AI.Agent.Controllers
         [HttpPost("ExecutePrompt")]
         public async Task<string> ExecutePrompt([FromBody]AIPrompt prompt) 
         {
-            return await _aIAgentService.ExecuteOllama(prompt.Prompt);
+            return await _aIAgentService.Execute(prompt.Prompt);
         }
     }
 
